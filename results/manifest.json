@@ -1,0 +1,130 @@
+{
+  "source": "Lystea/CESNET-TLS-YEAR22-PARQUET",
+  "revision": "bc3e2a48158d481837c9a9427c2de8f747001e7a",
+  "shards": {
+    "2022-01": [
+      "D20220115.parquet"
+    ],
+    "2022-02": [
+      "D20220215.parquet"
+    ],
+    "2022-03": [
+      "D20220315.parquet"
+    ],
+    "2022-04": [
+      "D20220415.parquet"
+    ],
+    "2022-05": [
+      "D20220515.parquet"
+    ],
+    "2022-06": [
+      "D20220615.parquet"
+    ],
+    "2022-07": [
+      "D20220715.parquet"
+    ],
+    "2022-08": [
+      "D20220815.parquet"
+    ],
+    "2022-09": [
+      "D20220915.parquet"
+    ],
+    "2022-10": [
+      "D20221015.parquet"
+    ],
+    "2022-11": [
+      "D20221115.parquet"
+    ],
+    "2022-12": [
+      "D20221215.parquet"
+    ]
+  },
+  "sha256": {
+    "D20220115.parquet": "34ca03e73b725a18dc7ebb21d86535b7a8ee0f050d565d068ec5c9f582a17d96",
+    "D20220215.parquet": "7d4e2017ff57c66fd55f75e97f3e9422fd1f266b97cc5844ff5fce9c24e50d15",
+    "D20220315.parquet": "ed215958870710b1c380dbb8317f480b43909f1246d45a69c0d14c0f7ca9c84f",
+    "D20220415.parquet": "8fe11c76362323f9627265d03c0909ecf73b02bc3add374b197070ef05182cb6",
+    "D20220515.parquet": "c15a7d0dcee167629c7970dfbe4155d1c8632ddb722c884ac2a0c5780dbb06a3",
+    "D20220615.parquet": "70687c6a13ed130d1524218b380ddeb823a4ceaf260383c2b2649b3c645cabec",
+    "D20220715.parquet": "5bce33469baea59669bf681e78b793455ce360e8f1faefa8df0b3d515af6cb26",
+    "D20220815.parquet": "c56d82de77c570e30b4f431d9ee5f82008dda71cdf3760ea4f0b3dc17285709c",
+    "D20220915.parquet": "7243fcef7956fe238a85aee6bbae6cd466ed7df5137b0b485e5b514d308f698a",
+    "D20221015.parquet": "a023f4b8a1cc47509b8255126de7c6c0d5acb33ae9c46569ea663b3b48d72ac8",
+    "D20221115.parquet": "a6e2c5fad8fa70bca1aac97782f269aa08991c1d85b072e2311529ebb2d631e7",
+    "D20221215.parquet": "c2d5df9c2904a71bbe286b34b4a6556c18659136af53f1d098b21e04f9a112ab"
+  },
+  "configuration": {
+    "revision": "bc3e2a48158d481837c9a9427c2de8f747001e7a",
+    "days_per_month": 2,
+    "day_of_month": 15,
+    "train_cap": 10000,
+    "test_cap": 2000,
+    "seed": 42,
+    "cache": "cache/sample.npz",
+    "epochs": 8,
+    "smoke": false
+  },
+  "known_services": [
+    "apple-itunes",
+    "apple-location",
+    "apple-updates",
+    "appnexus",
+    "avast",
+    "bing",
+    "bitdefender-gravityzone",
+    "chmi",
+    "discord",
+    "doh",
+    "dropbox",
+    "eset-edf",
+    "eset-edtd",
+    "facebook-graph",
+    "github",
+    "google-ads",
+    "google-play",
+    "google-www",
+    "instagram",
+    "kaspersky",
+    "microsoft-defender",
+    "microsoft-diagnostic",
+    "microsoft-onedrive",
+    "microsoft-push",
+    "microsoft-settings",
+    "microsoft-update",
+    "ndk",
+    "o2tv",
+    "outlook",
+    "pubmatic",
+    "rubiconproject",
+    "seznam-authentication",
+    "seznam-media",
+    "seznam-ssp",
+    "skype",
+    "spotify",
+    "tiktok",
+    "twitch",
+    "twitter",
+    "youtube"
+  ],
+  "held_out_services": [
+    "ea-games",
+    "facebook-media",
+    "facebook-messenger",
+    "facebook-web",
+    "grammarly",
+    "maps-cz",
+    "microsoft-authentication",
+    "office365",
+    "seznam-email",
+    "teams"
+  ],
+  "january_train": 235332,
+  "january_reference": 58833,
+  "training_seconds": {
+    "classifier": 82.8,
+    "autoencoder": 2.3,
+    "cade": 6.0
+  },
+  "training_machine": "Darwin arm64",
+  "torch_version": "2.15.0"
+}
